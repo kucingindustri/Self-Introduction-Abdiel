@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Mahasiswa IPB</title>
+    <style>
+        /* Reset CSS dasar untuk konsistensi */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #F8EDD9; /* Warna background lembut */
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* Container Utama: Membuat efek kartu */
+        .container {
+            background-color: #F8EDD9;
+            width: 100%;
+            max-width: 800px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Efek bayangan */
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Header: Bagian Foto dan Nama */
+        header {
+            background-color: #327039; /* Warna tema biru profesional */
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Membuat foto bulat */
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        main {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #F8EDD9;
+            padding-bottom: 20px;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #327039;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            border-left: 5px solid #327039;
+            padding-left: 10px;
+        }
+
+        /* Styling Tabel Biodata */
+        .bio-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .bio-table td {
+            padding: 8px 0;
+            vertical-align: top;
+        }
+
+        .label {
+            font-weight: bold;
+            width: 150px;
+            color: #327039;
+        }
+
+        /* Video Styling */
+        .video-container {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        /* Footer & Social Media */
+        footer {
+            background-color: #327039;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .social-links {
+            margin-top: 10px;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            padding: 8px 16px;
+            border: 1px solid white;
+            border-radius: 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: #327039;
+            border-color: #327039;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="Photo GM.jpeg" alt="Foto Profil" class="profile-img">
+            <h1>Abdiel Avila Naufal</h1>
+            <p>Mahasiswa Teknik Industri Pertanian | IPB University</p>
+        </header>
+
+        <main>
+            <section id="biodata">
+                <h2>Biodata Diri</h2>
+                <table class="bio-table">
+                    <tr>
+                        <td class="label">Nama Lengkap</td>
+                        <td>: Abdiel Avila Naufal</td>
+                    </tr>
+                    <tr>
+                        <td class="label">NIM</td>
+                        <td>: F3401241014</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Program Studi</td>
+                        <td>: Teknik Industri Pertanian</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Asal Daerah</td>
+                        <td>: Jember, Jawa Timur</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Email</td>
+                        <td>: abdielavila0001naufal@apps.ipb.ac.id</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="hobi">
+                <h2>Minat & Hobi</h2>
+                <p>
+                    Saya memiliki ketertarikan yang besar dalam dunia <strong> public speaking</strong> dan <strong>eksplorasi</strong> alam secara luas. 
+                    Saya senang untuk membuka <strong>opportunity</strong> baru dalam hidup sehingga perasaan berpetualang ini selalu melekat dalam jiwa dan raga. Tuhan memberikan segala peluang untuk bisa dimanfaatkan sebaik-baiknya oleh manusia. <strong>Be brave, be Kind! </strong>
+                </p>
+                
+                <div class="video-container">
+                    <video autoplay muted loop controls>
+                        <source src="Video mendaki gunung.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung tag video.
+                    </video>
+                </div>
+                <p style="font-size: 0.8rem; color: #133020; margin-top: 5px; text-align: center;">
+                    *Footage video saya pergi mendaki Gunung Buthak, Jawa Timur
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Hubungi saya melalui media sosial:</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/abdielavilaa/" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com/in/abdiel-avila-naufal-747937323?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+            </div>
+            <br>
+            <p style="font-size: 0.8rem;">&copy; Abdiel Avila Naufal</p>
+        </footer>
+    </div>
+
+</body>
+</html>
